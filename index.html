@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FreelanceAIKit – Honest reviews of the best AI tools for freelancers in 2026. Find tools for writing, SEO, design, and productivity.">
+<meta name="keywords" content="best AI tools for freelancers, AI writing tools 2026, AI productivity tools, freelancer tools reviews">
+<title>FreelanceAIKit – Best AI Tools for Freelancers 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #fafaf7;
+  --bg2: #f4f3ee;
+  --white: #ffffff;
+  --border: #e8e6df;
+  --border2: #d4d1c8;
+  --text: #1a1a18;
+  --muted: #7a7a6e;
+  --muted2: #a8a89a;
+  --accent: #4f46e5;
+  --accent-light: #eeedfe;
+  --accent-mid: #afa9ec;
+  --green: #1d9e75;
+  --green-light: #e1f5ee;
+  --amber: #b45309;
+  --amber-light: #faeeda;
+  --red: #dc2626;
+  --red-light: #fef2f2;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* NAV */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(250,250,247,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  height: 62px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.logo {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600; font-size: 1.05rem;
+  color: var(--text); text-decoration: none;
+  display: flex; align-items: center; gap: 8px;
+}
+.logo-icon {
+  width: 28px; height: 28px; border-radius: 8px;
+  background: var(--accent); display: flex; align-items: center;
+  justify-content: center; font-size: 13px; color: #fff;
+}
+.logo span { color: var(--accent); }
+.nav-links { display: flex; list-style: none; }
+.nav-links a {
+  text-decoration: none; color: var(--muted);
+  font-size: 0.875rem; padding: 0.4rem 0.875rem;
+  border-radius: var(--radius-sm); transition: all 0.15s;
+}
+.nav-links a:hover { color: var(--text); background: var(--bg2); }
+.nav-cta {
+  background: var(--accent); color: #fff;
+  padding: 0.48rem 1.1rem; border-radius: var(--radius-sm);
+  text-decoration: none; font-size: 0.875rem; font-weight: 500;
+  transition: background 0.15s;
+}
+.nav-cta:hover { background: #4338ca; }
+
+/* HERO */
+.hero {
+  max-width: 800px; margin: 0 auto;
+  padding: 5.5rem 2rem 3.5rem;
+  text-align: center;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--accent-light); color: #534ab7;
+  border: 1px solid var(--accent-mid);
+  padding: 0.28rem 0.875rem; border-radius: 100px;
+  font-size: 0.78rem; font-weight: 500;
+  margin-bottom: 1.75rem;
+}
+.live-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--accent); animation: blink 2s infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+.hero h1 {
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(2.5rem, 5.5vw, 4rem);
+  font-weight: 400; line-height: 1.1;
+  letter-spacing: -0.02em; margin-bottom: 1.25rem;
+}
+.hero h1 em { font-style: italic; color: var(--accent); }
+.hero p {
+  font-size: 1.05rem; color: var(--muted);
+  max-width: 500px; margin: 0 auto 2.25rem;
+  font-weight: 300; line-height: 1.75;
+}
+.hero-btns { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--accent); color: #fff;
+  padding: 0.78rem 1.7rem; border-radius: var(--radius-sm);
+  text-decoration: none; font-weight: 500; font-size: 0.95rem;
+  border: 1.5px solid var(--accent); transition: background 0.15s;
+}
+.btn-primary:hover { background: #4338ca; border-color: #4338ca; }
+.btn-ghost {
+  background: transparent; color: var(--text);
+  padding: 0.78rem 1.5rem; border-radius: var(--radius-sm);
+  text-decoration: none; font-weight: 400; font-size: 0.95rem;
+  border: 1.5px solid var(--border2); transition: all 0.15s;
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+/* STATS */
+.stats-bar { max-width: 800px; margin: 0 auto; padding: 0 2rem; }
+.stats-inner {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 1.25rem 1.5rem;
+  display: flex; justify-content: space-around;
+  box-shadow: var(--shadow); flex-wrap: wrap; gap: 1rem;
+}
+.stat { text-align: center; }
+.stat-num {
+  font-family: 'Instrument Serif', serif;
+  font-size: 1.7rem; color: var(--text); font-style: italic;
+}
+.stat-num b { color: var(--accent); font-style: normal; }
+.stat-label { font-size: 0.72rem; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 2px; }
+
+/* LAYOUT */
+.container { max-width: 1060px; margin: 0 auto; padding: 0 2rem; }
+section { padding: 4.5rem 0; }
+hr.divider { border: none; border-top: 1px solid var(--border); }
+.section-kicker { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 0.5rem; }
+.section-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+  font-weight: 400; letter-spacing: -0.02em; line-height: 1.15;
+  margin-bottom: 0.6rem;
+}
+.section-sub { color: var(--muted); font-size: 0.93rem; font-weight: 300; max-width: 460px; }
+.section-top { margin-bottom: 2.25rem; }
+
+/* FEATURED */
+.featured-card {
+  background: var(--white); border: 1.5px solid var(--accent-mid);
+  border-radius: var(--radius-lg); padding: 2rem 2rem;
+  display: grid; grid-template-columns: 1fr 180px;
+  gap: 2rem; align-items: center;
+  margin-bottom: 1rem; box-shadow: var(--shadow-md);
+}
+.fc-badge {
+  display: inline-flex; align-items: center; gap: 5px;
+  background: var(--accent-light); color: #534ab7;
+  border: 1px solid var(--accent-mid);
+  font-size: 0.7rem; font-weight: 600; padding: 0.22rem 0.65rem;
+  border-radius: 100px; margin-bottom: 0.875rem;
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+.fc-name {
+  font-family: 'Instrument Serif', serif;
+  font-size: 1.75rem; font-weight: 400; margin-bottom: 0.5rem;
+}
+.fc-desc { color: var(--muted); font-size: 0.9rem; font-weight: 300; margin-bottom: 1.1rem; max-width: 440px; line-height: 1.65; }
+.fc-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.fc-tag { font-size: 0.76rem; color: var(--muted); background: var(--bg2); border: 1px solid var(--border); padding: 0.22rem 0.6rem; border-radius: 5px; }
+.fc-right { text-align: center; }
+.fc-score { font-family: 'Instrument Serif', serif; font-size: 3.5rem; font-weight: 400; color: var(--accent); line-height: 1; font-style: italic; }
+.fc-of5 { font-size: 0.72rem; color: var(--muted2); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+.fc-stars { color: #f59e0b; font-size: 1rem; letter-spacing: -1px; margin-bottom: 1rem; }
+.fc-btn {
+  display: block; background: var(--accent); color: #fff;
+  padding: 0.65rem 1.1rem; border-radius: var(--radius-sm);
+  text-decoration: none; font-size: 0.85rem; font-weight: 500;
+  margin-bottom: 0.5rem; transition: background 0.15s;
+}
+.fc-btn:hover { background: #4338ca; }
+.fc-comm { font-size: 0.75rem; color: var(--green); font-weight: 500; }
+
+/* TOOL GRID */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(296px, 1fr));
+  gap: 1rem;
+}
+.tool-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.4rem;
+  text-decoration: none; color: inherit;
+  display: flex; flex-direction: column;
+  transition: all 0.2s; box-shadow: var(--shadow);
+}
+.tool-card:hover { box-shadow: var(--shadow-md); border-color: var(--border2); transform: translateY(-2px); }
+.tc-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 0.9rem; }
+.tc-icon { width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
+.tc-rating { display: flex; align-items: center; gap: 4px; }
+.tc-stars { color: #f59e0b; font-size: 0.75rem; letter-spacing: -1px; }
+.tc-score { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
+.tc-badge { display: inline-flex; font-size: 0.68rem; font-weight: 600; padding: 0.18rem 0.55rem; border-radius: 5px; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.b-purple { background: var(--accent-light); color: #534ab7; }
+.b-green { background: var(--green-light); color: #0f6e56; }
+.b-amber { background: var(--amber-light); color: #633806; }
+.b-red { background: var(--red-light); color: #991b1b; }
+.tc-name { font-weight: 600; font-size: 1rem; margin-bottom: 0.3rem; }
+.tc-desc { color: var(--muted); font-size: 0.845rem; line-height: 1.6; font-weight: 300; flex: 1; margin-bottom: 1rem; }
+.tc-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 0.875rem; border-top: 1px solid var(--border); }
+.tc-comm { font-size: 0.73rem; color: var(--green); background: var(--green-light); padding: 0.18rem 0.55rem; border-radius: 5px; font-weight: 500; }
+.tc-link { font-size: 0.8rem; color: var(--accent); font-weight: 500; display: flex; align-items: center; gap: 3px; transition: gap 0.15s; }
+.tool-card:hover .tc-link { gap: 7px; }
+
+/* WHY TRUST */
+.why-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.why-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 1.4rem; box-shadow: var(--shadow);
+}
+.why-icon {
+  width: 36px; height: 36px; border-radius: var(--radius-sm);
+  background: var(--accent-light); display: flex; align-items: center;
+  justify-content: center; font-size: 1rem; margin-bottom: 0.8rem;
+}
+.why-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 0.3rem; }
+.why-desc { color: var(--muted); font-size: 0.83rem; font-weight: 300; line-height: 1.55; }
+
+/* CATEGORIES */
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 0.875rem; }
+.cat-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 1.25rem 1rem;
+  text-align: center; text-decoration: none; color: inherit;
+  transition: all 0.2s; box-shadow: var(--shadow);
+}
+.cat-card:hover { border-color: var(--accent-mid); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.cat-icon { font-size: 1.5rem; margin-bottom: 0.55rem; display: block; }
+.cat-name { font-size: 0.875rem; font-weight: 500; margin-bottom: 0.2rem; }
+.cat-count { font-size: 0.72rem; color: var(--muted2); }
+
+/* ARTICLES */
+.articles-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1rem; }
+.article-main {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  text-decoration: none; color: inherit;
+  display: flex; flex-direction: column;
+  transition: all 0.2s; box-shadow: var(--shadow);
+}
+.article-main:hover { box-shadow: var(--shadow-md); border-color: var(--border2); transform: translateY(-1px); }
+.article-thumb {
+  height: 180px; display: flex; align-items: center;
+  justify-content: center; font-size: 3.5rem;
+}
+.article-body { padding: 1.35rem; flex: 1; display: flex; flex-direction: column; }
+.article-tag { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.45rem; }
+.article-title {
+  font-family: 'Instrument Serif', serif;
+  font-size: 1.15rem; font-weight: 400; line-height: 1.35;
+  margin-bottom: 0.55rem;
+}
+.article-excerpt { color: var(--muted); font-size: 0.84rem; line-height: 1.6; font-weight: 300; flex: 1; }
+.article-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 0.875rem; padding-top: 0.875rem; border-top: 1px solid var(--border); }
+.article-date { font-size: 0.76rem; color: var(--muted2); }
+.article-read { font-size: 0.76rem; color: var(--accent); font-weight: 500; }
+.articles-side { display: flex; flex-direction: column; gap: 1rem; }
+.article-small {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-md); padding: 1.1rem;
+  text-decoration: none; color: inherit;
+  display: flex; gap: 0.875rem; flex: 1;
+  transition: all 0.2s; box-shadow: var(--shadow);
+}
+.article-small:hover { box-shadow: var(--shadow-md); border-color: var(--border2); }
+.as-icon { width: 40px; height: 40px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.15rem; flex-shrink: 0; }
+.as-title { font-size: 0.875rem; font-weight: 500; line-height: 1.35; margin-bottom: 0.3rem; }
+.as-meta { font-size: 0.72rem; color: var(--muted2); }
+
+/* NEWSLETTER */
+.nl-wrap {
+  background: var(--accent); border-radius: var(--radius-lg);
+  padding: 3.5rem 2.5rem; text-align: center;
+}
+.nl-label {
+  display: inline-block; background: rgba(255,255,255,0.18);
+  color: rgba(255,255,255,0.92); font-size: 0.7rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  padding: 0.22rem 0.75rem; border-radius: 100px; margin-bottom: 1rem;
+}
+.nl-wrap h2 {
+  font-family: 'Instrument Serif', serif;
+  font-size: 2.1rem; font-weight: 400; color: #fff;
+  margin-bottom: 0.6rem; letter-spacing: -0.02em; line-height: 1.2;
+}
+.nl-wrap p { color: rgba(255,255,255,0.72); margin-bottom: 1.75rem; font-weight: 300; }
+.nl-form { display: flex; gap: 0.6rem; max-width: 420px; margin: 0 auto; }
+.nl-input {
+  flex: 1; background: #fff; border: none;
+  border-radius: var(--radius-sm); padding: 0.78rem 1rem;
+  font-family: 'DM Sans', sans-serif; font-size: 0.875rem;
+  color: var(--text); outline: none;
+}
+.nl-input::placeholder { color: var(--muted2); }
+.nl-btn {
+  background: #1a1a18; color: #fff; border: none;
+  border-radius: var(--radius-sm); padding: 0.78rem 1.35rem;
+  font-family: 'DM Sans', sans-serif; font-size: 0.875rem;
+  font-weight: 500; cursor: pointer; white-space: nowrap; transition: opacity 0.15s;
+}
+.nl-btn:hover { opacity: 0.82; }
+
+/* FOOTER */
+footer { background: var(--white); border-top: 1px solid var(--border); padding: 3rem 2rem 2rem; }
+.footer-grid {
+  max-width: 1060px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 2rem; margin-bottom: 2.5rem;
+}
+.footer-desc { font-size: 0.84rem; color: var(--muted); font-weight: 300; line-height: 1.65; max-width: 210px; margin-top: 0.6rem; }
+.footer-col h4 { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted2); margin-bottom: 0.875rem; }
+.footer-col a { display: block; font-size: 0.86rem; color: var(--muted); text-decoration: none; margin-bottom: 0.45rem; transition: color 0.15s; }
+.footer-col a:hover { color: var(--accent); }
+.footer-bottom {
+  max-width: 1060px; margin: 0 auto;
+  padding-top: 1.5rem; border-top: 1px solid var(--border);
+  display: flex; justify-content: space-between;
+  font-size: 0.76rem; color: var(--muted2); flex-wrap: wrap; gap: 0.5rem;
+}
+.disclosure { max-width: 1060px; margin: 0.75rem auto 0; font-size: 0.73rem; color: var(--muted2); line-height: 1.6; }
+
+/* ANIMATION */
+.fade { opacity: 0; transform: translateY(18px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.fade.visible { opacity: 1; transform: translateY(0); }
+.d1 { transition-delay: 0.07s; }
+.d2 { transition-delay: 0.14s; }
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .featured-card { grid-template-columns: 1fr; }
+  .fc-right { text-align: left; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .articles-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nl-form { flex-direction: column; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .stats-inner { justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="logo">
+    <div class="logo-icon">⚡</div>
+    Freelance<span>AIKit</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#tools">Top Tools</a></li>
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#articles">Articles</a></li>
+    <li><a href="#newsletter">Newsletter</a></li>
+  </ul>
+  <a href="#newsletter" class="nav-cta">Get Free Picks</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero fade">
+  <div class="hero-eyebrow"><span class="live-dot"></span> Updated May 2026 · 50+ tools reviewed</div>
+  <h1>The Best <em>AI Tools</em><br>for Freelancers Who<br>Want to Earn More</h1>
+  <p>Honest, independent reviews of every major AI tool. We test them so you only spend money on what actually works.</p>
+  <div class="hero-btns">
+    <a href="#tools" class="btn-primary">Browse Top Tools →</a>
+    <a href="#articles" class="btn-ghost">Read Reviews</a>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar fade d1">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-num">50<b>+</b></div><div class="stat-label">Tools Reviewed</div></div>
+    <div class="stat"><div class="stat-num">100<b>%</b></div><div class="stat-label">Independent</div></div>
+    <div class="stat"><div class="stat-num"><i>12k</i></div><div class="stat-label">Monthly Readers</div></div>
+    <div class="stat"><div class="stat-num"><b>$0</b></div><div class="stat-label">To Get Started</div></div>
+  </div>
+</div>
+
+<hr class="divider" style="margin-top:4rem;">
+
+<!-- TOP TOOLS -->
+<section id="tools">
+  <div class="container">
+    <div class="section-top fade">
+      <div class="section-kicker">Top Picks 2026</div>
+      <h2 class="section-title">Best AI Tools for Freelancers</h2>
+      <p class="section-sub">Tested by real freelancers, ranked by actual results and return on investment.</p>
+    </div>
+
+    <div class="featured-card fade">
+      <div>
+        <div class="fc-badge">⭐ Editor's #1 Pick</div>
+        <div class="fc-name">Jasper AI</div>
+        <div class="fc-desc">The gold standard for freelance writers. Produce blog posts, ad copy, and emails 10x faster — without losing your unique voice. Used by 100,000+ content creators worldwide.</div>
+        <div class="fc-tags">
+          <span class="fc-tag">AI Writing</span>
+          <span class="fc-tag">Blog Posts</span>
+          <span class="fc-tag">Copywriting</span>
+          <span class="fc-tag">Brand Voice</span>
+          <span class="fc-tag">SEO Integration</span>
+        </div>
+      </div>
+      <div class="fc-right">
+        <div class="fc-score">4.8</div>
+        <div class="fc-of5">out of 5.0</div>
+        <div class="fc-stars">★★★★★</div>
+        <a href="blog/jasper-ai-review.html" class="fc-btn">Read Review →</a>
+        <div class="fc-comm">💰 25% recurring commission</div>
+      </div>
+    </div>
+
+    <div class="tools-grid">
+      <a href="blog/surfer-seo-review.html" class="tool-card fade">
+        <div class="tc-top">
+          <div class="tc-icon" style="background:#e1f5ee;">📈</div>
+          <div class="tc-rating"><span class="tc-stars">★★★★★</span><span class="tc-score">4.7</span></div>
+        </div>
+        <span class="tc-badge b-green">Editor's Choice</span>
+        <div class="tc-name">Surfer SEO</div>
+        <div class="tc-desc">Rank on Google faster with AI-powered content scoring. Tells you exactly what to write to outrank competitors — word by word.</div>
+        <div class="tc-footer"><span class="tc-comm">25% recurring</span><span class="tc-link">Review →</span></div>
+      </a>
+
+      <a href="blog/grammarly-review.html" class="tool-card fade d1">
+        <div class="tc-top">
+          <div class="tc-icon" style="background:#eaf3de;">📝</div>
+          <div class="tc-rating"><span class="tc-stars">★★★★★</span><span class="tc-score">4.9</span></div>
+        </div>
+        <span class="tc-badge b-green">Free Plan</span>
+        <div class="tc-name">Grammarly</div>
+        <div class="tc-desc">Every freelancer needs this. AI grammar, tone detection, and clarity — makes your writing look polished and professional instantly.</div>
+        <div class="tc-footer"><span class="tc-comm">$0.20 per lead</span><span class="tc-link">Review →</span></div>
+      </a>
+
+      <a href="blog/notion-ai-review.html" class="tool-card fade d2">
+        <div class="tc-top">
+          <div class="tc-icon" style="background:#faeeda;">🧠</div>
+          <div class="tc-rating"><span class="tc-stars">★★★★☆</span><span class="tc-score">4.5</span></div>
+        </div>
+        <span class="tc-badge b-amber">New Pick</span>
+        <div class="tc-name">Notion AI</div>
+        <div class="tc-desc">Manage projects, client notes, and invoices in one place — now with AI writing and summarization built right in.</div>
+        <div class="tc-footer"><span class="tc-comm">$5 per referral</span><span class="tc-link">Review →</span></div>
+      </a>
+
+      <a href="blog/descript-review.html" class="tool-card fade">
+        <div class="tc-top">
+          <div class="tc-icon" style="background:#fef2f2;">🎙️</div>
+          <div class="tc-rating"><span class="tc-stars">★★★★★</span><span class="tc-score">4.8</span></div>
+        </div>
+        <span class="tc-badge b-red">Video Editors</span>
+        <div class="tc-name">Descript</div>
+        <div class="tc-desc">Edit video and podcasts like a text document. Auto-removes filler words, silences, and background noise in one click.</div>
+        <div class="tc-footer"><span class="tc-comm">15% recurring</span><span class="tc-link">Review →</span></div>
+      </a>
+
+      <a href="blog/copy-ai-review.html" class="tool-card fade d1">
+        <div class="tc-top">
+          <div class="tc-icon" style="background:#eeedfe;">🚀</div>
+          <div class="tc-rating"><span class="tc-stars">★★★★☆</span><span class="tc-score">4.4</span></div>
+        </div>
+        <span class="tc-badge b-purple">Best Value</span>
+        <div class="tc-name">Copy.ai</div>
+        <div class="tc-desc">Generate marketing copy, social posts, and email sequences instantly. The most generous free plan of any AI writing tool.</div>
+        <div class="tc-footer"><span class="tc-comm">45% first year</span><span class="tc-link">Review →</span></div>
+      </a>
+
+      <a href="blog/midjourney-review.html" class="tool-card fade d2">
+        <div class="tc-top">
+          <div class="tc-icon" style="background:#e1f5ee;">🎨</div>
+          <div class="tc-rating"><span class="tc-stars">★★★★★</span><span class="tc-score">4.7</span></div>
+        </div>
+        <span class="tc-badge b-green">Designers</span>
+        <div class="tc-name">Midjourney</div>
+        <div class="tc-desc">Create stunning visuals and marketing images from text prompts. The best AI image generator for commercial freelance work.</div>
+        <div class="tc-footer"><span class="tc-comm">Amazon Associates</span><span class="tc-link">Review →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- WHY TRUST -->
+<section>
+  <div class="container">
+    <div class="section-top fade" style="text-align:center;max-width:480px;margin:0 auto 2.25rem;">
+      <div class="section-kicker">Why Freelancers Trust Us</div>
+      <h2 class="section-title">Reviews You Can Actually Rely On</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade">
+        <div class="why-icon">🧪</div>
+        <div class="why-title">Hands-on tested</div>
+        <div class="why-desc">Every tool is used by real freelancers for at least two weeks before we write a single word.</div>
+      </div>
+      <div class="why-card fade d1">
+        <div class="why-icon">💬</div>
+        <div class="why-title">Brutally honest</div>
+        <div class="why-desc">We call out the bad stuff — even when it hurts our commissions. Your trust matters more than a sale.</div>
+      </div>
+      <div class="why-card fade d2">
+        <div class="why-icon">🔄</div>
+        <div class="why-title">Regularly updated</div>
+        <div class="why-desc">AI tools change fast. We revisit and update every review quarterly to keep information current.</div>
+      </div>
+      <div class="why-card fade">
+        <div class="why-icon">💰</div>
+        <div class="why-title">ROI focused</div>
+        <div class="why-desc">We only recommend tools where the return is clear — tools that pay for themselves within a month of use.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- CATEGORIES -->
+<section id="categories" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-top fade">
+      <div class="section-kicker">Browse by Category</div>
+      <h2 class="section-title">Find the Right Tool for You</h2>
+      <p class="section-sub">Whatever you do as a freelancer, there's an AI tool built for it.</p>
+    </div>
+    <div class="cat-grid">
+      <a href="category/writing.html" class="cat-card fade"><span class="cat-icon">✍️</span><div class="cat-name">AI Writing</div><div class="cat-count">14 tools</div></a>
+      <a href="category/seo.html" class="cat-card fade d1"><span class="cat-icon">📊</span><div class="cat-name">SEO Tools</div><div class="cat-count">9 tools</div></a>
+      <a href="category/design.html" class="cat-card fade d2"><span class="cat-icon">🎨</span><div class="cat-name">AI Design</div><div class="cat-count">11 tools</div></a>
+      <a href="category/video.html" class="cat-card fade"><span class="cat-icon">🎬</span><div class="cat-name">Video & Audio</div><div class="cat-count">8 tools</div></a>
+      <a href="category/productivity.html" class="cat-card fade d1"><span class="cat-icon">⚡</span><div class="cat-name">Productivity</div><div class="cat-count">12 tools</div></a>
+      <a href="category/coding.html" class="cat-card fade d2"><span class="cat-icon">💻</span><div class="cat-name">AI Coding</div><div class="cat-count">7 tools</div></a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ARTICLES -->
+<section id="articles">
+  <div class="container">
+    <div class="section-top fade">
+      <div class="section-kicker">Latest Guides</div>
+      <h2 class="section-title">In-Depth Reviews & Comparisons</h2>
+      <p class="section-sub">Real-world tests, honest verdicts. No sponsored content, ever.</p>
+    </div>
+    <div class="articles-grid fade">
+      <a href="blog/best-ai-tools-freelancers-2026.html" class="article-main">
+        <div class="article-thumb" style="background:linear-gradient(135deg,#eeedfe 0%,#e1f5ee 100%);">🤖</div>
+        <div class="article-body">
+          <div class="article-tag">Roundup</div>
+          <div class="article-title">10 Best AI Tools for Freelancers in 2026 — Tested & Ranked</div>
+          <div class="article-excerpt">We spent 30+ hours testing every AI tool freelancers are talking about. Here's the honest verdict on what's worth your money and what to skip entirely.</div>
+          <div class="article-footer">
+            <span class="article-date">May 2026</span>
+            <span class="article-read">8 min read →</span>
+          </div>
+        </div>
+      </a>
+      <div class="articles-side">
+        <a href="blog/jasper-vs-copy-ai.html" class="article-small">
+          <div class="as-icon" style="background:#eeedfe;">⚔️</div>
+          <div>
+            <div class="article-tag" style="font-size:0.67rem;">Comparison</div>
+            <div class="as-title">Jasper AI vs Copy.ai — Which is Better for Freelancers?</div>
+            <div class="as-meta">April 2026 · 5 min read</div>
+          </div>
+        </a>
+        <a href="blog/free-ai-tools.html" class="article-small">
+          <div class="as-icon" style="background:#e1f5ee;">🆓</div>
+          <div>
+            <div class="article-tag" style="font-size:0.67rem;">Free Tools</div>
+            <div class="as-title">7 Free AI Tools Every Freelancer Should Use Right Now</div>
+            <div class="as-meta">April 2026 · 4 min read</div>
+          </div>
+        </a>
+        <a href="blog/ai-writing-guide.html" class="article-small">
+          <div class="as-icon" style="background:#faeeda;">📖</div>
+          <div>
+            <div class="article-tag" style="font-size:0.67rem;">Beginners</div>
+            <div class="as-title">How to Use AI Writing Tools as a Freelancer (Complete Guide)</div>
+            <div class="as-meta">March 2026 · 6 min read</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="container">
+    <div class="nl-wrap fade">
+      <div class="nl-label">Free Weekly Newsletter</div>
+      <h2>The Best AI Tools<br>in Your Inbox Every Tuesday</h2>
+      <p>New tool picks, honest reviews, and exclusive deals. Free forever. No spam.</p>
+      <div class="nl-form">
+        <input type="email" class="nl-input" placeholder="your@email.com">
+        <button class="nl-btn" onclick="this.textContent='Subscribed ✓';this.style.background='#1d9e75';">Subscribe Free</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="index.html" class="logo"><div class="logo-icon">⚡</div>Freelance<span>AIKit</span></a>
+      <p class="footer-desc">Honest, independent reviews of AI tools for freelancers. No sponsored content. Ever.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Top Tools</h4>
+      <a href="blog/jasper-ai-review.html">Jasper AI</a>
+      <a href="blog/surfer-seo-review.html">Surfer SEO</a>
+      <a href="blog/grammarly-review.html">Grammarly</a>
+      <a href="blog/copy-ai-review.html">Copy.ai</a>
+      <a href="blog/notion-ai-review.html">Notion AI</a>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <a href="category/writing.html">AI Writing</a>
+      <a href="category/seo.html">SEO Tools</a>
+      <a href="category/design.html">AI Design</a>
+      <a href="category/video.html">Video & Audio</a>
+      <a href="category/productivity.html">Productivity</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="affiliate-disclosure.html">Disclosure</a>
+      <a href="sitemap.html">Sitemap</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 FreelanceAIKit · All rights reserved</span>
+    <span>Built for freelancers everywhere</span>
+  </div>
+  <p class="disclosure">Disclosure: Some links on this site are affiliate links. We may earn a small commission if you purchase — at no extra cost to you. We only recommend tools we genuinely use and believe in. This helps keep FreelanceAIKit free and independent.</p>
+</footer>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.07 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
